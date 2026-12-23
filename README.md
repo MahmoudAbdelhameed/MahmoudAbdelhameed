@@ -18,9 +18,9 @@ I'm a Senior Test Automation Engineer / SDET with **8+ years of experience** des
 
 ## ⭐ Selected portfolio projects
 
-- [**Playwright Automation Framework**](https://github.com/MahmoudAbdelhameed/playwright-automation-framework) — Original TypeScript + Playwright framework with UI/API coverage, fixtures, Page Objects, strict typing, cross-browser CI, and engineering documentation.
+- [**Playwright Automation Framework**](https://github.com/MahmoudAbdelhameed/playwright-automation-framework) — Original TypeScript + Playwright framework with UI/API coverage, strict typing, fixtures, and cross-browser CI.
+- [**AI Agent Quality Harness**](https://github.com/MahmoudAbdelhameed/ai-agent-quality-harness) — Original evaluation methodology for agent action correctness, tenant isolation, conversational quality, and stop-ship thresholds.
 - [**Professional Portfolio**](https://mahmoudabdelhameed.github.io) — CV and professional profile.
-- **AI Agent Quality Harness** — Planned original repository for agent action correctness, tenant isolation, conversational quality, and stop-ship evaluation.
 
 ## 🧭 What I work on
 
@@ -84,17 +84,6 @@ I'm a Senior Test Automation Engineer / SDET with **8+ years of experience** des
 - **ISTQB Certified Mobile Application Tester (CTFL-MAT)**
 
 Also completed AWS AI Practitioner Challenge (Udacity), Microsoft OpenHack: DevOps, and ISTQB Advanced Test Automation Engineer and Security Tester training.
-
-## 📊 GitHub at a glance
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MahmoudAbdelhameed&show_icons=true&theme=tokyonight&hide_border=true" alt="Mahmoud's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MahmoudAbdelhameed&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-
-<img src="https://streak-stats.demolab.com?user=MahmoudAbdelhameed&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-</div>
 
 ## 📬 Let's connect
 
