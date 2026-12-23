@@ -16,6 +16,12 @@ I'm a Senior Test Automation Engineer / SDET with **8+ years of experience** des
 
 ---
 
+## ⭐ Selected portfolio projects
+
+- [**Playwright Automation Framework**](https://github.com/MahmoudAbdelhameed/playwright-automation-framework) — Original TypeScript + Playwright framework with UI/API coverage, fixtures, Page Objects, strict typing, cross-browser CI, and engineering documentation.
+- [**Professional Portfolio**](https://mahmoudabdelhameed.github.io) — CV and professional profile.
+- **AI Agent Quality Harness** — Planned original repository for agent action correctness, tenant isolation, conversational quality, and stop-ship evaluation.
+
 ## 🧭 What I work on
 
 - **AI agent quality:** Defined three evaluation areas and six safety contracts, including stop-ship criteria for risky actions and isolation failures.
